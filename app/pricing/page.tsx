@@ -91,7 +91,7 @@ const ADD_ON_SERVICES = [
     price: "3,000",
     period: "session",
     description:
-      "Expert tax planning strategies to minimize your tax liability",
+      "Expert tax planningg strategies to minimize your tax liability",
     icon: FaFileInvoiceDollar,
   },
   {
@@ -128,7 +128,7 @@ const FAQS = [
   },
   {
     q: "Do you offer discounts for annual payment?",
-    a: "Yes, we offer 15% discount on annual payments for all plans.",
+    a: "Yes, we offer 15% discounnt on annual payments for all plans.",
   },
   {
     q: "Is there a free trial?",
